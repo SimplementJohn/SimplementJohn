@@ -13,19 +13,18 @@ Single file: `README.md` — GitHub profile page (repo `SimplementJohn/Simplemen
 | Tool icons | skillicons.dev | `?i=rust,c,cpp,js,html,react,arduino,docker,linux,grafana,androidstudio` |
 | Featured Projects | shields.io + logos des repos | RUSTY-RDC, LUCID-TEXT (étoiles, dernière release) |
 | Extra badges | shields.io | Obsidian, Claude, Ollama |
-| GitHub Stats | github-readme-stats.vercel.app | `theme=tokyonight&hide_border=true` |
-| Top Languages | github-readme-stats.vercel.app | `layout=compact&theme=tokyonight` |
 | Activity Graph | github-readme-activity-graph.vercel.app | `theme=tokyo-night&area=true&hide_border=true` |
 
 ## Thème global
 
-**Tokyo Night** partout — `tokyonight` (stats) / `tokyo-night` (activity graph).
+**Tokyo Night** partout — `tokyo-night` (activity graph).
 
 ## Blocs supprimés
 
 - Streak stats (demolab) — retiré à la demande
 - GitHub Trophies — retiré à la demande
 - Pin card Rackula — retiré à la demande
+- GitHub Stats + Top Languages (github-readme-stats) — retirés, service en 503
 
 ## Notes de style
 
