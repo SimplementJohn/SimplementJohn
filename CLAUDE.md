@@ -10,7 +10,8 @@ Single file: `README.md` — GitHub profile page (repo `SimplementJohn/Simplemen
 |---|---|---|
 | Typing animation | readme-typing-svg.demolab.com | `?font=Fira+Code&theme=0E75B6&center=true` |
 | Profile views badge | komarev.com/ghpvc | `?username=simplementjohn&style=flat-square` |
-| Tool icons | skillicons.dev | `?i=c,cpp,js,html,react,arduino,docker,linux,grafana,androidstudio` |
+| Tool icons | skillicons.dev | `?i=rust,c,cpp,js,html,react,arduino,docker,linux,grafana,androidstudio` |
+| Featured Projects | shields.io + logos des repos | RUSTY-RDC, LUCID-TEXT (étoiles, dernière release) |
 | Extra badges | shields.io | Obsidian, Claude, Ollama |
 | GitHub Stats | github-readme-stats.vercel.app | `theme=tokyonight&hide_border=true` |
 | Top Languages | github-readme-stats.vercel.app | `layout=compact&theme=tokyonight` |
@@ -36,6 +37,7 @@ Single file: `README.md` — GitHub profile page (repo `SimplementJohn/Simplemen
 
 - `jj.png` — logo justejohn.fr
 - `rackula.png` — logo projet Rackula
+- `rustyfiles.png` — logo projet RustyFiles (contribution)
 - `github.svg` — inutilisé
 
 ## Liens
