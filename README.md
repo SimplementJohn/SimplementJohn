@@ -100,3 +100,5 @@
   <img align="center" src="https://raw.githubusercontent.com/SimplementJohn/SimplementJohn/main/rustyfiles.png" alt="RustyFiles" height="30" width="30" />
 </a>
 &nbsp;<a href="https://github.com/gelenmedya/rustyfiles" target="blank"><b>RustyFiles</b></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/storytold/pdfcraft" target="blank"><b>PdfCraft</b></a>
