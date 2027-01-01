@@ -91,14 +91,43 @@
 
 ### 🤝 Contributions
 
-<a href="https://github.com/RackulaLives/Rackula" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/SimplementJohn/SimplementJohn/main/rackula.png" alt="Rackula" height="30" width="30" />
-</a>
-&nbsp;<a href="https://github.com/RackulaLives/Rackula" target="blank"><b>Rackula</b></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/gelenmedya/rustyfiles" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/SimplementJohn/SimplementJohn/main/rustyfiles.png" alt="RustyFiles" height="30" width="30" />
-</a>
-&nbsp;<a href="https://github.com/gelenmedya/rustyfiles" target="blank"><b>RustyFiles</b></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/storytold/pdfcraft" target="blank"><b>PdfCraft</b></a>
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/storytold/pdfcraft"><img src="https://raw.githubusercontent.com/storytold/pdfcraft/HEAD/assets/app-icon/hicolor/256x256/apps/ai.storyteller.pdfcraft.png" alt="PdfCraft logo" height="72" width="72" /></a>
+      <br />
+      <a href="https://github.com/storytold/pdfcraft"><b>PdfCraft</b></a>
+      <br />
+      PDF reader and editor, in Rust.
+      <br /><br />
+      <sub>Co-authored the fix that removes bookmarks of deleted pages.</sub>
+      <br /><br />
+      <a href="https://github.com/storytold/pdfcraft/stargazers"><img src="https://img.shields.io/github/stars/storytold/pdfcraft?style=flat-square&color=0e75b6" alt="Stars" /></a>
+      <a href="https://github.com/storytold/pdfcraft/pull/8646"><img src="https://img.shields.io/badge/my_work-merged-8250df?style=flat-square&logo=github&logoColor=white" alt="My merged work" /></a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/gelenmedya/rustyfiles"><img src="https://raw.githubusercontent.com/SimplementJohn/SimplementJohn/main/rustyfiles.png" alt="RustyFiles logo" height="72" width="72" /></a>
+      <br />
+      <a href="https://github.com/gelenmedya/rustyfiles"><b>RustyFiles</b></a>
+      <br />
+      Fast file manager, in Rust.
+      <br /><br />
+      <sub>Added RUSTY-RDC and LUCID-TEXT to its add-on list.</sub>
+      <br /><br />
+      <a href="https://github.com/gelenmedya/rustyfiles/stargazers"><img src="https://img.shields.io/github/stars/gelenmedya/rustyfiles?style=flat-square&color=0e75b6" alt="Stars" /></a>
+      <a href="https://github.com/gelenmedya/rustyfiles/pulls?q=is%3Apr+is%3Amerged+author%3ASimplementJohn"><img src="https://img.shields.io/badge/my_work-merged-8250df?style=flat-square&logo=github&logoColor=white" alt="My merged work" /></a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/RackulaLives/Rackula"><img src="https://raw.githubusercontent.com/RackulaLives/Rackula/HEAD/static/brand/logo-mark-256.png" alt="Rackula logo" height="72" width="72" /></a>
+      <br />
+      <a href="https://github.com/RackulaLives/Rackula"><b>Rackula</b></a>
+      <br />
+      Rack layout designer.
+      <br /><br />
+      <sub>Fixed an image collision between tabs, and cleaned up types.</sub>
+      <br /><br />
+      <a href="https://github.com/RackulaLives/Rackula/stargazers"><img src="https://img.shields.io/github/stars/RackulaLives/Rackula?style=flat-square&color=0e75b6" alt="Stars" /></a>
+      <a href="https://github.com/RackulaLives/Rackula/pulls?q=is%3Apr+is%3Amerged+author%3ASimplementJohn"><img src="https://img.shields.io/badge/my_work-merged-8250df?style=flat-square&logo=github&logoColor=white" alt="My merged work" /></a>
+    </td>
+  </tr>
+</table>
